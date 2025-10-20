@@ -1,0 +1,7 @@
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/pioasm.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/edit_cache.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/rebuild_cache.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/list_install_components.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/install.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/install/local.dir
+/home/grace/200x/Lab1/test-blink/build/pioasm/CMakeFiles/install/strip.dir

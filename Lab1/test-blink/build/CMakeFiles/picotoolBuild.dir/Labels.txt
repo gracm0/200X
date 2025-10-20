@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/grace/200x/Lab1/test-blink/build/CMakeFiles/picotoolBuild
+/home/grace/200x/Lab1/test-blink/build/CMakeFiles/picotoolBuild.rule
+/home/grace/200x/Lab1/test-blink/build/CMakeFiles/picotoolBuild-complete.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/grace/200x/Lab1/test-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

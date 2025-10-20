@@ -1,0 +1,5 @@
+/home/grace/200x/Lab1/test-blink/build/_deps/picotool/picotool
+/home/grace/200x/Lab1/test-blink/build/_deps/picotool/picotoolTargets.cmake
+/home/grace/200x/Lab1/test-blink/build/_deps/picotool/picotoolTargets-release.cmake
+/home/grace/200x/Lab1/test-blink/build/_deps/picotool/picotoolConfig.cmake
+/home/grace/200x/Lab1/test-blink/build/_deps/picotool/picotoolConfigVersion.cmake
